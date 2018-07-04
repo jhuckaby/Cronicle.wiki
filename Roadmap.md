@@ -1,5 +1,3 @@
-# Roadmap
-
 Here are the big-ticket items slated for Cronicle's next major releases.
 
 # Version 1.0
