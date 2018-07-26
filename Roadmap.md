@@ -17,6 +17,7 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - Ability to add a custom note into the activity log.
 - Add user note to completed job (#JobDetails page)
 - Abandon socket.io in favor of ws.
+- Fix [Issue #82](https://github.com/jhuckaby/Cronicle/issues/82)
 
 # Version 2.0
 
