@@ -1,1 +1,2 @@
-Welcome to the Cronicle wiki!
+- [Roadmap](https://github.com/jhuckaby/Cronicle/wiki/Roadmap)
+- [Troubleshooting](https://github.com/jhuckaby/Cronicle/wiki/Troubleshooting)
