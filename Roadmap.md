@@ -37,3 +37,5 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 	- All UI requests (HTTP and WebSocket) should go to URL hostname
 	- Master server should proxy requests to slave servers as needed (example: live job log watch)
 - Support for mobile browsers
+- Fix [Issue #91](https://github.com/jhuckaby/Cronicle/issues/91)
+- Fix [Issue #92](https://github.com/jhuckaby/Cronicle/issues/92)
