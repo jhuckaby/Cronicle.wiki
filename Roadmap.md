@@ -17,7 +17,7 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - Ability to add a custom note into the activity log.
 - Add user note to completed job (#JobDetails page)
 - Abandon socket.io in favor of ws.
-- Fix [Issue #82](https://github.com/jhuckaby/Cronicle/issues/82)
+- Fix [Issue #82](https://github.com/jhuckaby/Cronicle/issues/82): Better support for mixed-case server hostnames
 
 # Version 2.0
 
@@ -37,5 +37,5 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 	- All UI requests (HTTP and WebSocket) should go to URL hostname
 	- Master server should proxy requests to slave servers as needed (example: live job log watch)
 - Support for mobile browsers
-- Fix [Issue #91](https://github.com/jhuckaby/Cronicle/issues/91)
-- Fix [Issue #92](https://github.com/jhuckaby/Cronicle/issues/92)
+- Fix [Issue #91](https://github.com/jhuckaby/Cronicle/issues/91): Improve chained jobs management
+- Fix [Issue #92](https://github.com/jhuckaby/Cronicle/issues/92): Control script not updating pid path
