@@ -18,6 +18,7 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - Add user note to completed job (#JobDetails page)
 - Abandon socket.io in favor of ws.
 - Fix [Issue #82](https://github.com/jhuckaby/Cronicle/issues/82): Better support for mixed-case server hostnames
+- From [Issue #93](https://github.com/jhuckaby/Cronicle/issues/93) Implement a "Copy Event..." button.
 
 # Version 2.0
 
@@ -39,3 +40,4 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - Support for mobile browsers
 - Fix [Issue #91](https://github.com/jhuckaby/Cronicle/issues/91): Improve chained jobs management
 - Fix [Issue #92](https://github.com/jhuckaby/Cronicle/issues/92): Control script not updating pid path
+- From [Issue #93](https://github.com/jhuckaby/Cronicle/issues/93) Add the ability for events/jobs to specify a custom e-mail template for notifications.
