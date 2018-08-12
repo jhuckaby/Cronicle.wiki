@@ -16,7 +16,6 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - [ ] Need easy way to run job on the CLI, simulate JSON in/out, etc.
 - [ ] Ability to add a custom note into the activity log.
 - [ ] Add user note to completed job (#JobDetails page)
-- [ ] Abandon socket.io in favor of ws.
 - [ ] Fix [Issue #82](https://github.com/jhuckaby/Cronicle/issues/82): Better support for mixed-case server hostnames
 - [X] From [Issue #93](https://github.com/jhuckaby/Cronicle/issues/93) Implement a "Copy Event..." button.
 
@@ -28,7 +27,7 @@ Here are the big-ticket items slated for Cronicle's next major releases.
 - [ ] Active Directory / LDAP authentication
 - [ ] User Data: Plugin should be able to write to a 'user_data' JSON object, which will "save" the data for the next run.
 - [ ] Graphical timeline showing all events that ran, when, and their durations
-- [ ] More granular user permissions
+- [X] More granular user permissions
 	- https://github.com/jhuckaby/Cronicle/issues/33
 - [ ] Allow jobs to specify more than just progress while running
 	- Allow them to send back a table of data, or HTML blob, which would update in the UI every N seconds.
