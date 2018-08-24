@@ -31,7 +31,7 @@ By default, there are four actions that generate a web hook notification.  A job
 }
 ```
 
-If you want to disable any of the four notification actions, simply remove the corresponding keys.  For example, if you don't want a Slack notification for a job starting, simply remove the `` key.  You can also alter the message text here as well.  See the [web_hook_text_templates](https://github.com/jhuckaby/Cronicle#web_hook_text_templates) for details on the macro system.
+If you want to disable any of the four notification actions, simply remove the corresponding keys.  For example, if you don't want a Slack notification for a job starting, simply remove the `job_start` key.  You can also alter the message text here as well.  See the [web_hook_text_templates](https://github.com/jhuckaby/Cronicle#web_hook_text_templates) for details on the macro system.
 
 When you are done making changes to the `config.json` file, restart Cronicle by typing: `/opt/cronicle/bin/control.sh restart`.
 
