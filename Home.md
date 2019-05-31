@@ -1,3 +1,4 @@
+- [Community Work](https://github.com/jhuckaby/Cronicle/wiki/Community-Work)
 - [Roadmap](https://github.com/jhuckaby/Cronicle/wiki/Roadmap)
 - [Troubleshooting](https://github.com/jhuckaby/Cronicle/wiki/Troubleshooting)
 - [Slack Webhook Integration](https://github.com/jhuckaby/Cronicle/wiki/Slack-Webhook-Integration)
