@@ -16,4 +16,4 @@ Make sure to set your event's [Timeout](https://github.com/jhuckaby/Cronicle#eve
 
 Note that if you want to stop a continuously running job, you can simply abort it by clicking the "Abort" link on the Home tab.  As of Cronicle v0.8.30, manually aborted jobs will **not** fire off a chain reaction, even if you have an event listed to run on failure.
 
-Thanks to user @Jacketbg for coming up with this technique!
+Thanks to user [@Jacketbg](https://github.com/Jacketbg) for coming up with this technique!
