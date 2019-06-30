@@ -2,3 +2,4 @@
 - [Roadmap](https://github.com/jhuckaby/Cronicle/wiki/Roadmap)
 - [Troubleshooting](https://github.com/jhuckaby/Cronicle/wiki/Troubleshooting)
 - [Slack Webhook Integration](https://github.com/jhuckaby/Cronicle/wiki/Slack-Webhook-Integration)
+- [Continuously Running Jobs](https://github.com/jhuckaby/Cronicle/wiki/Continuously-Running-Jobs)
