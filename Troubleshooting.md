@@ -1,3 +1,67 @@
+## Node.js Version
+
+Make sure you have the latest stable Node.js for Cronicle to run smoothly.  As of 2023 the minimum supported version is v16.  Here are instructions for upgrading your Node.js via package manager:
+
+https://nodejs.org/en/download/package-manager
+
+Or grab a precompiled binary from here:
+
+https://nodejs.org/en/download/releases
+
+Cronicle expects the `node` binary to be in the root user's PATH.
+
+## Storage Transactions
+
+It is highly recommended that you enable **storage transactions**.  This protects against database corruption for events like backend storage errors, crashes and sudden power loss.  Cronicle ships with transactions enabled in the default config, but if you have an older version you may need to manually enable them.  Add these two properties into the `Storage` object in your `/opt/cronicle/conf/config.json` file:
+
+```js
+{
+	"Storage": {
+		"transactions": true,
+		"trans_auto_recover": true,
+		
+		...
+	}
+}
+```
+
+Make sure Cronicle is fully stopped on all master servers before making this change.
+
+## Storage Repair
+
+If you experience any strange behavior in Cronicle, such as job history not populating, you may have some database corruption.  In this case, a repair script is provided, which will scan the entire database and make any necessary repairs.
+
+To run the repair script, first stop Cronicle on all your master servers:
+
+```sh
+sudo /opt/cronicle/bin/control.sh stop
+```
+
+Then, run the repair script in "dry run" mode.  This will detect corruption but not make any changes:
+
+```sh
+sudo /opt/cronicle/bin/storage-repair.js --dryrun
+```
+
+If the script detects any issues in your storage database, the output will include something like:
+
+```
+Dry-run complete!
+4 repairs are needed.
+```
+
+Run the script without the `--dryrun` argument to actually make the repairs:
+
+```sh
+sudo /opt/cronicle/bin/storage-repair.js
+```
+
+Note that some data loss may occur when repairing storage records.  It is recommended that you always keep backups of your data.
+
+Once everything is repaired, you can restart Cronicle on all your master servers.
+
+## Server Hostnames
+
 Cronicle is very sensitive about server hostnames, and uses them to determine who is a member of the cluster, and who can and should become a master server.  If server's hostname has changed, then Cronicle can no longer find it in one of its internal lists.
 
 Here is how to fix this.  First, [stop Cronicle on all your servers](https://github.com/jhuckaby/Cronicle#starting-and-stopping), SSH to your master server, become root, and run this command:
