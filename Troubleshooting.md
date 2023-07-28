@@ -10,6 +10,12 @@ https://nodejs.org/en/download/releases
 
 Cronicle expects the `node` binary to be in the root user's PATH.
 
+## Cronicle Version
+
+Please make sure you are running the latest version of Cronicle.  Instructions are here:
+
+https://github.com/jhuckaby/Cronicle/blob/master/docs/CommandLine.md#upgrading-cronicle
+
 ## Storage Transactions
 
 It is highly recommended that you enable **storage transactions**.  This protects against database corruption for events like backend storage errors, crashes and sudden power loss.  Cronicle ships with transactions enabled in the default config, but if you have an older version you may need to manually enable them.  Add these two properties into the `Storage` object in your `/opt/cronicle/conf/config.json` file:
